@@ -1,0 +1,5 @@
+include README.md LICENSE
+include assets/teaser.webp assets/demo.webp
+recursive-include native CMakeLists.txt *.cpp *.md
+recursive-include examples *.txt
+recursive-include src/groundingvln/configs *.yaml *.json

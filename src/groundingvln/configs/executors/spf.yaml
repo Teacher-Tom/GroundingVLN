@@ -1,0 +1,6 @@
+executor: spf
+max_depth_m: 10.0
+goal_radius_m: 0.25
+aggregate_actions: true
+max_forward_m: 1.0
+max_turn_deg: 180.0

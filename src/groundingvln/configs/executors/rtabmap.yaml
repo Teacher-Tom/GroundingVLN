@@ -1,0 +1,9 @@
+executor: rtabmap
+max_depth_m: 10.0
+visual_sample_m: 0.15
+visual_turn_deg: 5.0
+control_step_m: 0.5
+registration: visual
+min_inliers: 20
+max_features: 1500
+max_local_map_size: 2000

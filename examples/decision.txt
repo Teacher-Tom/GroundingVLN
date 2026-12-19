@@ -1,0 +1,4 @@
+<think>
+I can see a <obj>doorway|[500, 430]</obj> ahead. I will move toward the <target>floor|[500, 780]</target> just before it.
+</think>
+{"current_task": "Walk to the doorway.", "action": {"type": "move"}, "target_point": {"label": "floor", "point_2d": [500, 780]}}
