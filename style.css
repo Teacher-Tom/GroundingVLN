@@ -70,11 +70,7 @@ sup{font-size:.7em;line-height:0;vertical-align:super;font-weight:580;margin-lef
 .primary .icon{width:16px}
 .btn .icon{stroke-width:1.9}
 .hero .ctas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,540px);container-type:inline-size}
-.ctas .btn.release{flex-direction:column;height:60px;line-height:1.2;gap:4px;padding-inline:5px}
-.release>span{display:block}
-.release img,.release .icon{display:inline-block;vertical-align:-.27em;width:1.35em;height:1.35em;margin-right:3px}
-.release small{font-size:.78rem;font-weight:500;color:var(--quiet);letter-spacing:0}
-.release:disabled{color:var(--ink);opacity:1;cursor:default;box-shadow:none;background:var(--tint)}
+.ctas .btn.release{padding-inline:5px}
 @container (max-width:440px){.release .weights{display:none}}
 /* The first-person camera and the model's three-view observation are separate. */
 #scene{position:relative;isolation:isolate;width:100%;overflow:hidden;border-radius:20px;box-shadow:0 20px 50px -22px #0d31355c,0 2px 7px #0b333319;background:#112337;color:white}
@@ -539,7 +535,6 @@ body:has(dialog[open]){overflow:hidden}
 @media(max-width:375px){
  .hero{gap:19px}
  .hero .ctas .btn{font-size:.785rem;gap:4px;padding-inline:2px}
- .hero .release small{font-size:.75rem}
 }
 
 @media (min-width:901px) and (max-width:1010px){.hero .btn{padding-inline:7px}}
