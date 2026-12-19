@@ -10,8 +10,6 @@
   <a href="https://huggingface.co/TeacherTom/GroundingVLN_checkpoints"><img src="https://img.shields.io/badge/Hugging_Face-Model-FFD21E?style=flat&amp;labelColor=555555&amp;logo=huggingface" alt="Model on Hugging Face"></a>
   &nbsp;
   <a href="https://huggingface.co/datasets/TeacherTom/GroundingCotVLN-188K"><img src="https://img.shields.io/badge/Hugging_Face-Dataset-FFD21E?style=flat&amp;labelColor=555555&amp;logo=huggingface" alt="Dataset on Hugging Face"></a>
-  &nbsp;
-  <a href="https://teacher-tom.github.io/GroundingVLN/#demos"><img src="https://img.shields.io/badge/Demo-Navigation_Replays-FFD63A?style=flat&amp;labelColor=555555" alt="Navigation Demos"></a>
 </p>
 
 <p align="center"><strong>ICLR 2027</strong></p>
